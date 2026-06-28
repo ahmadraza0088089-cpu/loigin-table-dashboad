@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My webpage is that</title>
+    <style>
+        /* Reset default margins and paddings for a clean, professional look */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body styling: Professional font stack, base font size, color scheme, and spacing */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern, professional font family */
+            font-size: 16px; /* Base font size for readability */
+            color: #ddc4e9; /* Dark blue-gray text color for professionalism */
+            background: linear-gradient(135deg, #0000 0%, #448da3 100%); /* Subtle gradient background for elegance */
+            text-align: left; /* Default left alignment */
+            line-height: 1.8; /* Increased line height for better readability */
+            text-decoration: none; /* No default decoration */
+            letter-spacing: 0.5px; /* Slight letter spacing for polish */
+            word-spacing: 1px; /* Word spacing for flow */
+            padding: 20px; /* Padding around the body */
+            min-height: 100vh; /* Full height for layout */
+        }
+
+        /* Container for centering content and adding max width for professional layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fcf6f6; /* White background for content area */
+            padding: 40px;
+            border-radius: 10px; /* Rounded corners for modern look */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+        }
+
+        /* Header section styling */
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3498db; /* Blue accent line */
+        }
+
+        /* Main heading styling with custom font size and color */
+        h1 {
+            font-size: 2.5em; /* Larger size for impact */
+            color: #2980b9; /* Professional blue */
+            text-align: center;
+            margin-bottom: 10px;
+            text-transform: uppercase; /* Uppercase for emphasis */
+            letter-spacing: 1px;
+        }
+
+        /* Subheading styling */
+        h2 {
+            font-size: 2em;
+            color: #34495e;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Other headings with decreasing sizes and consistent styling */
+        h3 {
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        h4 {
+            font-size: 1.6em;
+            color: #34495e;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        h5 {
+            font-size: 1.4em;
+            color: #7f8c8d;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        h6 {
+            font-size: 1.2em;
+            color: #95a5a6;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+
+        /* Paragraph styling with padding and professional spacing */
+        p {
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #f8f9fa; /* Light gray background for paragraphs */
+            border-left: 4px solid #3498db; /* Blue left border for accent */
+            border-radius: 5px;
+            transition: all 0.3s ease; /* Smooth transition for hover */
+        }
+
+        /* Hover effect for paragraphs: Change color, background, and add shadow */
+        p:hover {
+            color: #e74c3c; /* Red text on hover for attention */
+            background-color: #ecf0f1; /* Lighter background */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Enhanced shadow */
+            transform: translateY(-2px); /* Slight lift effect */
+        }
+
+        /* Hover effect for h1: Change color and add underline with animation */
+        h1:hover {
+            color: #e67e22; /* Orange color on hover */
+            text-decoration: underline;
+            text-decoration-color: #f39c12;
+            text-decoration-thickness: 3px;
+            transition: color 0.4s ease, text-decoration 0.4s ease;
+        }
+
+        /* Hover effect for h2: Similar to h1 but with different color */
+        h2:hover {
+            color: #27ae60; /* Green on hover */
+            text-decoration: underline;
+            text-decoration-color: #2ecc71;
+            text-decoration-thickness: 2px;
+            transition: color 0.4s ease, text-decoration 0.4s ease;
+        }
+
+        /* Hover effect for mark: Add shadow and change background */
+        mark {
+            background-color: #f1c40f; /* Yellow highlight */
+            padding: 2px 4px;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        mark:hover {
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5); /* Dramatic shadow */
+            background-color: #e67e22; /* Orange background on hover */
+            color: white;
+        }
+
+        /* Horizontal rule styling for section separation */
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #3498db, #2ecc71); /* Gradient line */
+            margin: 40px 0;
+            border-radius: 1px;
+        }
+
+        /* Footer styling for completeness */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #bdc3c7;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+
+        /* Responsive design for mobile devices */
+        @media (max-width: 768px) {
+            body {
+                font-size: 14px;
+                padding: 10px;
+            }
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            p {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ict and its topic</h1>
+            <h2>communication</h2>
+        </header>
+
+        <!-- Introduction Section -->
+        <section>
+            <h3>Introduction to networking</h3>
+    <p>Networking is the practice of connecting computers and devices to share resources and communicate with each other. It enables the exchange of data, files, and services across different systems.</p>
+            <p>NETWORKING in word are become a crucial part of modern technology, enabling seamless communication and data transfer between devices.</p>
+            <hr>
+        </section>
+
+        <!-- Headings and Basic Text Section -->
+        <section>
+            <h3>Introduction to networking</h3>
+            <h4>Understanding Network Basics</h4>
+            <p>Headings from <h1> to <h6> provide structure and hierarchy to content. For instance, <h1> is used for the main title, while <h6> might denote minor subsections. This helps in organizing information logically.</p>
+            <h5>Paragraphs and Emphasis</h5>
+            <p>Paragraphs are essential for conveying detailed information. Within them, we can apply <b>bold</b> and <strong>strong emphasis</strong> to highlight important points. Similarly, <i>italic</i> and <em>emphasized</em> text add nuance to the narrative.</p>
+            <p>Additionally, <u>underlined text</u> draws attention, and <mark>highlighted text</mark> stands out for key terms or quotes. These elements enhance readability and user engagement.</p>
+            <hr>
+        </section>
+
+        <!-- Modifications and Special Characters Section -->
+        <section>
+            <h3>Introduction to networking</h3>
+            <h4>Understanding Network Basics</h4>
+            <p>To indicate changes or corrections, we use <small>smaller text</small> for disclaimers or footnotes. For edits, <del>deleted text</del> shows removals, while <ins>inserted text</ins> highlights additions.</p>
+            <h5>Subscripts and Superscripts</h5>
+            <p>Scientific and mathematical content often requires subscripts and superscripts. For example, water is H<sub>2</sub>O, and Einstein's equation is E=mc<sup>2</sup>. These tags ensure proper formatting for technical accuracy.</p>
+            <hr>
+        </section>
+
+        <!-- Line Breaks and Separators Section -->
+        <section>
+            <h3>Line Breaks and Structural Elements</h3>
+            <h4>Breaking Lines for Flow</h4>
+            <p>Line breaks are useful for poetry or addresses. This is the first line.<br>This is the second line after a break.<br>And here's a third line for demonstration.</p>
+            <p>Horizontal rules, like the <hr> tags used throughout, visually separate sections, improving the page's organization and professional appearance.</p>
+            <h5>Interactive Elements</h5>
+            <p>Hover over this paragraph to see a smooth color transition and background change. Similarly, try hovering over the main heading or any <mark>marked text</mark> for additional effects.</p>
+            <hr>
+        </section>
+
+        <!-- Advanced Examples Section -->
+        <section>
+            <h3>Advanced Text Combinations</h3>
+            <h4>Combining Tags for Rich Content</h4>
+            <p>Tags can be nested for complex formatting. For example, <b><i>bold and italic text</i></b> combines emphasis, while <mark><strong>highlighted strong text</strong></mark> adds multiple layers of styling.</p>
+            <p>This approach allows for creative and professional presentations, such as in reports or educational materials.</p>
+            <h5>Practical Applications</h5>
+            <p>In real-world scenarios, these tags improve content accessibility. Screen readers interpret <strong> and <em> differently, aiding users with disabilities. CSS enhances visual appeal without compromising functionality.</p>
+            <hr>
+        </section>
+
+        <!-- Conclusion Section -->
+        <section>
+            <h3>Conclusion</h3>
+            <h4>Summary of Demonstrations</h4>
+            <p>This page has covered all required HTML text tags, applied comprehensive CSS styling, and implemented hover effects for interactivity. The design emphasizes professionalism with a clean, modern aesthetic.</p>
+            <p>By mastering these elements, developers can create engaging, accessible web content that stands out in a professional environment.</p>
+            <h5>Final Notes</h5>
+            <p>Thank you for exploring this demonstration. Feel free to inspect the code for learning purposes.</p>
+        </section>
+
+        <footer>
+            <p>assignment work of ict.</p>
+        </footer>
+    </div>
+</body>
+</html>
